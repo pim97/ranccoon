@@ -1,0 +1,26 @@
+{
+  "name": "ranccoon-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for ranccoon.com - Domain Rating tracking service",
+  "main": "scrape-ranccoon.js",
+  "scripts": {
+    "scrape": "node scrape-ranccoon.js",
+    "scrape:homepage": "node scrape-ranccoon.js homepage",
+    "scrape:leaderboard": "node scrape-ranccoon.js leaderboard",
+    "scrape:all": "node scrape-ranccoon.js all"
+  },
+  "keywords": [
+    "scraper",
+    "ranccoon",
+    "domain-rating",
+    "seo",
+    "backlinks"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
+
